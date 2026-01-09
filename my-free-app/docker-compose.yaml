@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  free-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: free-app-container
+    restart: always
+
